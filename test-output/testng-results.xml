@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-14T08:07:08 IST" name="Default suite" finished-at="2025-08-14T08:07:32 IST" duration-ms="24217">
+    <groups>
+      <group name="Regression">
+        <method signature="Groups.Login()[pri:2, instance:TestNG.Groups@32eff876]" name="Login" class="TestNG.Groups"/>
+      </group> <!-- Regression -->
+      <group name="sanity">
+        <method signature="Groups.OpenApp()[pri:1, instance:TestNG.Groups@32eff876]" name="OpenApp" class="TestNG.Groups"/>
+        <method signature="Groups.Login()[pri:2, instance:TestNG.Groups@32eff876]" name="Login" class="TestNG.Groups"/>
+        <method signature="Groups.search()[pri:3, instance:TestNG.Groups@32eff876]" name="search" class="TestNG.Groups"/>
+      </group> <!-- sanity -->
+    </groups>
+    <test started-at="2025-08-14T08:07:08 IST" name="Default test" finished-at="2025-08-14T08:07:32 IST" duration-ms="24217">
+      <class name="TestNG.Groups">
+        <test-method signature="OpenApp()[pri:1, instance:TestNG.Groups@32eff876]" started-at="2025-08-14T08:07:08 IST" name="OpenApp" finished-at="2025-08-14T08:07:29 IST" duration-ms="20189" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- OpenApp -->
+        <test-method signature="Login()[pri:2, instance:TestNG.Groups@32eff876]" started-at="2025-08-14T08:07:29 IST" name="Login" finished-at="2025-08-14T08:07:32 IST" duration-ms="3071" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Login -->
+        <test-method signature="search()[pri:3, instance:TestNG.Groups@32eff876]" started-at="2025-08-14T08:07:32 IST" name="search" finished-at="2025-08-14T08:07:32 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- search -->
+        <test-method signature="CloseApp()[pri:4, instance:TestNG.Groups@32eff876]" started-at="2025-08-14T08:07:32 IST" name="CloseApp" finished-at="2025-08-14T08:07:32 IST" duration-ms="812" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CloseApp -->
+      </class> <!-- TestNG.Groups -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
